@@ -49,3 +49,9 @@ impact, 1-bar latency), then confirmed with the kit's `grade-local`:
 
 The $100-slice family sits on a flat plateau (lookback 45–60, TP 200–250,
 SL 60–100 all land at +$4.8 to +$7.6), not a spike.
+
+Confirmed with the kit's `grade-local --driver process` (the same harness
+the server grades with, run twice): the entry above scores **+$6.21 net
+PnL, 35 trades, 1.07% max drawdown** on the dev window — comfortably
+through the dev gate (net PnL above $0) and the race's guardrails
+(at least 20 trades, max drawdown at most 25%).
